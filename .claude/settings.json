@@ -1,0 +1,47 @@
+{
+  "env": {
+    "CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS": "1",
+    "CLAUDE_CODE_EFFORT_LEVEL": "medium",
+    "CLAUDE_CODE_DISABLE_1M_CONTEXT": "1",
+    "CLAUDE_CODE_DISABLE_AUTO_MEMORY": "1",
+    "CLAUDE_CODE_DISABLE_BACKGROUND_TASKS": "1",
+    "CLAUDE_CODE_DISABLE_ADAPTIVE_THINKING": "1",
+    "CLAUDE_AUTOCOMPACT_PCT_OVERRIDE": "50",
+    "MAX_THINKING_TOKENS": "10000",
+    "MAX_MCP_OUTPUT_TOKENS": "10000",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+    "DISABLE_PROMPT_CACHING": "1",
+    "DISABLE_PROMPT_CACHING_OPUS": "1",
+    "ENABLE_PROMPT_CACHING_1H": "1"
+  },
+  "model": "opusplan",
+  "smallModel": "haiku",
+  "availableModels": [
+    "sonnet",
+    "haiku",
+    "opus"
+  ],
+  "effortLevel": "high",
+  "autoMemoryEnabled": false,
+  "cleanupPeriodDays": 1,
+  "contextWindow": {
+    "maxTokens": 50000,
+    "autoCompactThreshold": 0.85
+  },
+  "enabledMcpjsonServers": [
+    "context7",
+    "figma",
+    "github"
+  ],
+  "permissions": {
+    "deny": [
+      "Read(./.env)"
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "~/.claude/statusline.sh",
+    "padding": 0
+  },
+  "outputStyle": "Explanatory"
+}
